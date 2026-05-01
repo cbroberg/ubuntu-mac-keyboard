@@ -1,0 +1,4 @@
+*.compiled.xkb
+*.tmp
+.DS_Store
+

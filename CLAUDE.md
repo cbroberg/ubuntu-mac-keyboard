@@ -8,10 +8,11 @@
 
 | Area | Path | Notes |
 |---|---|---|
-| _(example — replace)_ App | `src/` | Main application code |
-| _(example — replace)_ Tests | `tests/` | Test suites |
-
-Replace the example rows above with this repo's real layout before relying on cardmem skills to scope changes.
+| Scripts | `scripts/` | `install.sh` (patches `/usr/share/X11/xkb/symbols/dk` + GNOME gsettings), `verify.sh`, `uninstall.sh` — Bash, run on Ubuntu/GNOME |
+| Docs | `docs/` | `troubleshooting.md`, `what-we-learned.md`; plan-docs in `docs/features/` |
+| CI | `.github/` | Fleet secret-gate + security workflows, Dependabot |
+| cardmem | `.claude/` | Fleet rules, decisions index, local settings |
+| Readme | `README.md` | User-facing install/verify/uninstall guide |
 
 ## Fleet rules (cardmem-owned)
 
